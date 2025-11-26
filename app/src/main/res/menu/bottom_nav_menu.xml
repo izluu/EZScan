@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/scanFragment"
+        android:title="Scan"
+        android:icon="@drawable/scan_qrcode_svgrepo_com"/>
+
+    <item
+        android:id="@+id/generateFragment"
+        android:title="Create"
+        android:icon="@drawable/ic_qrcode"/>
+
+    <item
+        android:id="@+id/historyFragment"
+        android:title="History"
+        android:icon="@drawable/ic_history"/>
+
+</menu>
